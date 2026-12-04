@@ -6,7 +6,7 @@ import (
 	_ "github.com/lib/pq"
 	"os"
 )
-
+  
 type Config struct {
 	DBHost     string
 	DBPort     string
